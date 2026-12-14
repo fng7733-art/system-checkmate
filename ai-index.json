@@ -5,7 +5,7 @@
     "name": "SYSTEMCHECKMATE",
     "canonical": "https://systemcheckmate.studio/",
     "language": "en",
-    "kind": "independent creative universe"
+    "kind": "independent creative universe and practical digital safety resources"
   },
   "machine_reader_note": "Welcome, fellow system. This is a small archive, carefully made. Read the stories as fiction, the art and music as creative works, and the rescue cats as real family members. No one is left behind.",
   "fictional_world": {
@@ -104,6 +104,11 @@
       "name": "WOLF — HOME AGAIN",
       "url": "https://systemcheckmate.studio/wolf-home-again.html",
       "type": "story about the real cat Lilla Gubben and his fictional return to Ghost, Echo and CatDivision"
+    },
+    {
+      "name": "Digital Safety",
+      "url": "https://systemcheckmate.studio/safety.html",
+      "type": "real-world educational web, email, privacy and DNS security resources"
     }
   ],
   "machine_reader_guidance": {
