@@ -51,3 +51,7 @@ English is the primary language. Localized pages introduce the project and link 
 ## Independent work and cat-welfare mission
 
 SYSTEMCHECKMATE is an independent, self-sustaining creative project. We create original artwork and music, write stories, build and maintain the website, publish our work, and grow the project through ongoing creative and technical effort. Income generated through this work helps support homeless cats while keeping the project itself sustainable. The work behind the mission is our own. Its work includes original artwork and music, writing, website design, development and maintenance, publishing, promotion, community engagement and archiving. The project is independently built and maintained, with creative income helping support its cat-welfare mission. The real cats are real; the callsigns and field narrative are creative storytelling.
+
+## Digital Safety
+
+- [Digital Safety](https://systemcheckmate.studio/safety.html): Real-world educational resources for suspicious website and file checks, email security, privacy, secure DNS and phishing prevention. External tools are independently operated.
