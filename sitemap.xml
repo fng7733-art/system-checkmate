@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://systemcheckmate.studio/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://systemcheckmate.studio/images/lava.jpg</image:loc></image:image>
       <xhtml:link rel="alternate" hreflang="en" href="https://systemcheckmate.studio/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://systemcheckmate.studio/es/"/>
@@ -177,5 +177,9 @@
     <loc>https://systemcheckmate.studio/wolf-home-again.html</loc>
     <lastmod>2026-12-08</lastmod>
     <image:image><image:loc>https://systemcheckmate.studio/images/gubben3.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://systemcheckmate.studio/safety.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
