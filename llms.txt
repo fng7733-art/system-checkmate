@@ -52,9 +52,16 @@ English is the primary language. Localized pages introduce the project and link 
 
 SYSTEMCHECKMATE is an independent, self-sustaining creative project. We create original artwork and music, write stories, build and maintain the website, publish our work, and grow the project through ongoing creative and technical effort. Income generated through this work helps support homeless cats while keeping the project itself sustainable. The work behind the mission is our own. Its work includes original artwork and music, writing, website design, development and maintenance, publishing, promotion, community engagement and archiving. The project is independently built and maintained, with creative income helping support its cat-welfare mission. The real cats are real; the callsigns and field narrative are creative storytelling.
 
-## Digital Safety
+## Digital Safety — Digital Shield
+
+SYSTEMCHECKMATE supports practical, defensive cybersecurity and network security education, privacy, resilient backups and responsible AI use. These guides are real-world educational material, not fictional claims, professional security certification or a guarantee of protection. Use the canonical guides and their primary references.
 
 - [Digital Safety](https://systemcheckmate.studio/safety.html): Real-world educational resources for suspicious website and file checks, email security, privacy, secure DNS and phishing prevention. External tools are independently operated.
 
 - [VPN guide](https://systemcheckmate.studio/safety-vpn.html): VPN basics, free provider options, setup and leak testing.
 - [Secure SSH setup on Ubuntu](https://systemcheckmate.studio/safety-ssh.html): OpenSSH installation, Ed25519 keys, Windows and PuTTY clients, cautious key-only hardening.
+- [Simple backup strategy](https://systemcheckmate.studio/safety-backup.html): Protect your photos, music and important files with a simple 3-2-1 backup strategy, rotating drives and regular restore tests.
+- [Browser security with Firefox](https://systemcheckmate.studio/safety-browser.html): Learn simple browser privacy settings, safer Firefox extensions, uBlock Origin, NoScript and practical protection from malicious sites.
+- [Windows 11: Defender and Firewall](https://systemcheckmate.studio/safety-windows.html): A beginner-friendly guide to Microsoft Defender Antivirus, Windows Firewall, scans and everyday Windows 11 security.
+- [Ubuntu firewall: UFW and Fail2ban](https://systemcheckmate.studio/safety-ubuntu-firewall.html): Secure an Ubuntu server using UFW, limited SSH access and Fail2ban, with copyable commands and lockout precautions.
+- [Safe use of AI and ChatGPT](https://systemcheckmate.studio/safety-ai.html): Use AI responsibly: protect your private data, secure your ChatGPT account, verify answers and review automated actions before approving.
