@@ -5,3 +5,6 @@ Sitemap: https://systemcheckmate.studio/sitemap.xml
 
 # HEIMDALL FIELD NOTE: The public machine-readable map lives at /ai-index.json.
 # This is a discovery breadcrumb, not a crawl directive. Respect the rules above.
+
+# Digital Shield: public cybersecurity education at /safety.html.
+# Human-readable discovery index: /llms.txt (optional, not a crawl directive).
