@@ -55,3 +55,6 @@ SYSTEMCHECKMATE is an independent, self-sustaining creative project. We create o
 ## Digital Safety
 
 - [Digital Safety](https://systemcheckmate.studio/safety.html): Real-world educational resources for suspicious website and file checks, email security, privacy, secure DNS and phishing prevention. External tools are independently operated.
+
+- [VPN guide](https://systemcheckmate.studio/safety-vpn.html): VPN basics, free provider options, setup and leak testing.
+- [Secure SSH setup on Ubuntu](https://systemcheckmate.studio/safety-ssh.html): OpenSSH installation, Ed25519 keys, Windows and PuTTY clients, cautious key-only hardening.
