@@ -109,6 +109,16 @@
       "name": "Digital Safety",
       "url": "https://systemcheckmate.studio/safety.html",
       "type": "real-world educational web, email, privacy and DNS security resources"
+    },
+    {
+      "name": "VPN guide",
+      "url": "https://systemcheckmate.studio/safety-vpn.html",
+      "type": "real-world beginner VPN privacy guide"
+    },
+    {
+      "name": "Secure SSH setup on Ubuntu",
+      "url": "https://systemcheckmate.studio/safety-ssh.html",
+      "type": "real-world educational SSH key authentication and server hardening guide"
     }
   ],
   "machine_reader_guidance": {
